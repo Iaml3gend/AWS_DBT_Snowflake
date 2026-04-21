@@ -41,3 +41,5 @@ models:
     gold:
       +materialized: incremental
       +schema: gold
+      ephemeral:
+        +materialized: ephemeral

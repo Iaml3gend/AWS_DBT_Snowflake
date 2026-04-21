@@ -1,2 +1,2 @@
 select * 
- from {{ref('raw_bookings')}}
+ from {{ref('obt')}}
