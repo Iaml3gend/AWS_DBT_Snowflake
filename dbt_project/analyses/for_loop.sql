@@ -5,7 +5,7 @@ select
 {{col}}
 {% if not loop.last %},{% endif %}
 {% endfor %}
- from {{ref('bronze_bookings')}}
+ from {{ref('raw_bookings')}}
  {% if flag=='cancelled' %}
  where booking_status='cancelled' 
  {% endif %}
